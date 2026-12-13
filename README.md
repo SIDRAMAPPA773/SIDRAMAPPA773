@@ -1,49 +1,108 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,100:1D4ED8&height=190&section=header&text=Sidramappa%20R%20Halannavar&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Student%20%7C%20C%2B%2B%20%26%20MERN%20Stack&descAlignY=65&descSize=17" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:0F766E,100:22D3EE&height=240&section=header&text=Sidramappa%20R%20Halannavar&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Computer%20Science%20Student%20%7C%20C%2B%2B%20%7C%20MERN%20Stack&descAlignY=58&descSize=17&animation=fadeIn"
+    width="100%"
+    alt="Sidramappa R Halannavar profile banner"
+  />
 
-  <p>
-    <a href="https://www.linkedin.com/in/sidramappa-halannavar-9184332b8">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://leetcode.com/u/SIDRAMAPPA_H/">
-      <img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" />
-    </a>
-    <a href="https://github.com/SIDRAMAPPA773">
-      <img src="https://img.shields.io/badge/GitHub-Projects-181717?style=flat&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-  </p>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=650&lines=Solving+DSA+problems+with+C%2B%2B;Building+full-stack+apps+with+the+MERN+stack;Learning%2C+building%2C+and+getting+better+every+day"
+    alt="Animated introduction"
+  />
+
+  <br />
+
+  <a href="https://github.com/SIDRAMAPPA773">
+    <img src="https://komarev.com/ghpvc/?username=SIDRAMAPPA773&style=for-the-badge&color=0F766E" alt="Profile views" />
+  </a>
+  <a href="https://www.linkedin.com/in/sidramappa-halannavar-9184332b8">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/SIDRAMAPPA_H/">
+    <img src="https://img.shields.io/badge/LeetCode-My%20profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" />
+  </a>
 </div>
 
-## About
+---
 
-I’m a Computer Science student aspiring to become a software engineer. I enjoy solving data structures and algorithms problems in **C++** and building full-stack applications with the **MERN stack**.
+## 👋 About me
 
-- Currently focused on: **DSA and software engineering**
-- Building: **Full-stack projects**
-- Interested in: **Problem solving and practical software development**
+I’m **Sidramappa R Halannavar**, a Computer Science student aspiring to become a software engineer. I enjoy working through **data structures and algorithms in C++** and turning ideas into **full-stack applications with the MERN stack**.
 
-## Featured projects
+I’m interested in writing useful software, learning how systems work, and improving through hands-on projects.
 
-| Project | What it does |
-|---|---|
-| [CodePath-AI / PrepTracker](https://github.com/SIDRAMAPPA773/CodePath-AI) | An AI-powered platform for tracking DSA progress, preparing for company interviews, improving resumes, and practicing mock interviews. |
-| [NetPulse](https://github.com/SIDRAMAPPA773/NetPulse) | A network monitoring and performance-analysis application with a React interface and backend monitoring services. |
+- 🧠 Practicing problem solving and DSA with **C++**
+- 🛠️ Building full-stack projects with **MongoDB, Express, React, and Node.js**
+- 🌱 Continuously learning and improving as a developer
 
-## Tech stack
+---
 
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+## 🚀 Featured projects
+
+<div align="center">
+
+<a href="https://github.com/SIDRAMAPPA773/CodePath-AI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDRAMAPPA773&repo=CodePath-AI&theme=tokyonight&hide_border=true" alt="CodePath-AI repository card" />
+</a>
+<a href="https://github.com/SIDRAMAPPA773/NetPulse">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SIDRAMAPPA773&repo=NetPulse&theme=tokyonight&hide_border=true" alt="NetPulse repository card" />
+</a>
+
+</div>
+
+### CodePath-AI · PrepTracker
+An AI-powered platform for tracking DSA progress, preparing for company interviews, improving resumes, and practicing mock interviews.
+
+### NetPulse
+A network monitoring and performance-analysis application, with a web interface and backend monitoring services.
+
+[Explore all my repositories →](https://github.com/SIDRAMAPPA773?tab=repositories)
+
+---
+
+## 🧰 Technologies
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,js,python,java,react,nodejs,express,mongodb,html,css,mysql,git,github&perline=7" alt="Technologies and tools" />
+</div>
+
+---
+
+## 📊 GitHub at a glance
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=SIDRAMAPPA773&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SIDRAMAPPA773&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
+</div>
+
+<div align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=SIDRAMAPPA773&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🧩 Problem solving
+
+<div align="center">
+  <a href="https://leetcode.com/u/SIDRAMAPPA_H/">
+    <img src="https://leetcard.jacoblin.cool/SIDRAMAPPA_H?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode activity card" />
+  </a>
+</div>
+
+## 📈 Contribution graph
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SIDRAMAPPA773&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="GitHub contribution graph" />
+</div>
 
 ---
 
 <div align="center">
-  <sub>Learning, building, and improving one project at a time.</sub>
+  <i>“Keep learning. Keep building. Keep moving forward.”</i>
+  <br /><br />
+  <a href="https://github.com/SIDRAMAPPA773">Thanks for visiting my profile!</a>
 </div>
+
+<img
+  src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:0F766E,100:0B1020&height=100&section=footer"
+  width="100%"
+  alt=""
+/>
